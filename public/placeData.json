@@ -1,0 +1,23 @@
+[
+  {
+    "id": 0,
+    "title": "Srimangal",
+    "preview": "Srimangal, known as the tea capital of Bangladesh, is a serene town surrounded by lush green tea gardens that stretch as far as the eye can see. The area is dotted with rolling hills...",
+    "description": "Srimangal, known as the tea capital of Bangladesh, is a serene town surrounded by lush green tea gardens that stretch as far as the eye can see. The area is dotted with rolling hills, rainforests, and numerous small rivers, making it perfect for nature lovers and photographers. Visitors can enjoy tea garden tours, taste the famous seven-layer tea, explore the nearby Lawachara National Park, and experience the unique lifestyle of the local tribal communities. The calm and refreshing atmosphere makes Srimangal a top destination for relaxation and eco-tourism.",
+    "image": "Sreemongol.png"
+  },
+  {
+    "id": 1,
+    "title": "Cox's Bazar",
+    "preview": "Cox's Bazar is a vibrant city and popular tourist hub on the southeastern coast of Bangladesh. Famous for its uninterrupted sandy beach—the longest in the world—it attracts visitors from across the globe...",
+    "description": "Cox's Bazar is a vibrant city and popular tourist hub on the southeastern coast of Bangladesh. Famous for its uninterrupted sandy beach—the longest in the world—it attracts visitors from across the globe. Beyond sunbathing and swimming, travelers can explore nearby attractions like Himchari National Park, Inani Beach, and the local fishing markets. The city also offers delicious coastal cuisine, lively marketplaces, and opportunities for adventurous water sports. Cox's Bazar is perfect for beach lovers, nature enthusiasts, and anyone seeking a lively coastal experience.",
+    "image": "Rectangle_1.png"
+  },
+  {
+    "id": 2,
+    "title": "Sundarbans",
+    "preview": "The Sundarbans is the world’s largest mangrove forest, straddling the border between Bangladesh and India. This UNESCO World Heritage Site is renowned for its unique ecosystem, tidal rivers, and dense network of islands...",
+    "description": "The Sundarbans is the world’s largest mangrove forest, straddling the border between Bangladesh and India. This UNESCO World Heritage Site is renowned for its unique ecosystem, tidal rivers, and dense network of islands. It is home to the iconic Royal Bengal Tiger, estuarine crocodiles, various species of birds, and diverse marine life. Visitors can enjoy guided boat tours, wildlife photography, and eco-tourism experiences while learning about the delicate balance of this remarkable habitat. The Sundarbans offer a once-in-a-lifetime adventure for nature lovers, wildlife enthusiasts, and anyone fascinated by untamed natural beauty.",
+    "image": "sundorbon.png"
+  }
+]
