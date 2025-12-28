@@ -1,26 +1,25 @@
-import React, { use, useState } from "react";
+import React, { useState } from "react";
 import ImgCard from "../ImgCard/ImgCard";
-import { NavLink } from "react-router";
+import { NavLink, useLoaderData } from "react-router";
 import { FaArrowRightLong } from "react-icons/fa6";
 
-const newsPromise = fetch("/placeData.json").then((res) => res.json());
-console.log(newsPromise);
 
 const ContentBox = () => {
-  const data = use(newsPromise);
-  console.log(data);
+  const data = useLoaderData();
+//   console.log(data);
   const [place, setPlace] = useState(null);
+//   console.log(place);
   return (
     <div className="flex flex-row-reverse justify-around items-center mt-28">
       <div className="flex justify-around items-center gap-8">
         {data.map((singlePicInfo) => (
-          // <NavLink to={`/detail/${singlePicInfo.id}`}>
+          
           <ImgCard
             onClick={() => setPlace(singlePicInfo)}
             key={singlePicInfo.id}
             singlePicInfo={singlePicInfo}
           ></ImgCard>
-          // </NavLink>
+
         ))}
       </div>
       <div>
